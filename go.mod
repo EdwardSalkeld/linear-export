@@ -6,7 +6,7 @@ require (
 	git.sr.ht/~emersion/gqlclient v0.0.0-20250318184027-d4a003529bba
 	github.com/joho/godotenv v1.5.1
 	gorm.io/datatypes v1.2.7
-	gorm.io/driver/postgres v1.6.2
+	gorm.io/driver/postgres v1.6.3
 	gorm.io/driver/sqlite v1.6.0
 	gorm.io/gorm v1.31.2
 )
